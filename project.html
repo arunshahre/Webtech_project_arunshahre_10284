@@ -1,0 +1,106 @@
+<html>
+<head>
+  <title>Arun's Portfolio</title>
+  <style>
+    body {
+      background: lightblue;
+      color: black;
+    }
+    header {
+      background: navy;
+      color: yellow;
+      padding: 20px;
+      text-align: center;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav a {
+      color: white;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: black;
+      text-align: center;
+    }
+    .project {
+      background:white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+    .btn {
+      padding: 8px 15px;
+      background: red;
+      color: whitesmoke;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: navy;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    @media (max-width: 600px) {
+      nav ul { flex-direction: column; }
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Arun Shahre Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm Arun Shahre , a student of Rungta International Skills University. </p>
+    <p2>I am currently persuing B.tech computer science engineering, </p2><br>
+    <p3>I have certain skills like:- </p3>
+    <ol style="color:navy">
+       <li>programming</li>
+       <li>gaming</li>
+       <li>editing</li>
+       <li>trading</li>
+    </ol>
+  </section>
+
+  <section id="projects">
+    <h2>My web Projects</h2>
+    <div class="project">
+      <h3>Table layout</h3>
+      <p>Created a table-based layout with merged cells, alignment, and caption using HTML </p>
+      <a href="https://github.com/arunshahre/WEBTECH_PRACTICALS_ARUNSHAHRE_10284/commit/e81278c4a0289d28311f13b0092f8d5ee617e279#diff-2bc44d202d0b97cbc179ce26b14a26dbea467c20ff6b7023029646429f5b512d" class="btn">View Code</a>
+    </div>
+    <div class="project">
+      <h3>Registration form</h3>
+      <p>Designed a webpage with an HTML form having text input, radio buttons, checkboxes, select menus, and 
+         submit/reset buttons </p>
+      <a href="https://github.com/arunshahre/WEBTECH_PRACTICALS_ARUNSHAHRE_10284/commit/e81278c4a0289d28311f13b0092f8d5ee617e279#diff-9d8b67aebd12d4ba3df0269411464c070513d62f00289631db11c41394a8352b" class="btn">View Code</a>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p>Email: arunshahre2417@gmail.com</p>
+    <p>GitHub: github.com/arunshahre</p>
+    <p>LinkedIn: linkedin.com/in/arunshahre</p>
+  </footer>
+</body>
+</html>
